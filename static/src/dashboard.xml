@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<template xml:space="preserve">
+    <t t-name="odoo_dashboard_components.CrmLeadDashboard">
+        <Layout display="{ controlPanel: {} }" className="'o_dashboard h-100'">
+            <div class="d-flex flex-wrap gap-3 p-3">
+
+                <DashboardItem>
+                    <div class="text-center">
+                        <h5>Total Leads</h5>
+                        <h2><t t-esc="state.totalLeads"/></h2>
+                    </div>
+                </DashboardItem>
+
+                <DashboardItem>
+                    <div class="text-center">
+                        <h5>Open Leads</h5>
+                        <h2><t t-esc="state.openLeads"/></h2>
+                    </div>
+                </DashboardItem>
+
+                <DashboardItem>
+                    <div class="text-center">
+                        <h5>Won Leads</h5>
+                        <h2><t t-esc="state.wonLeads"/></h2>
+                    </div>
+                </DashboardItem>
+
+                <DashboardItem>
+                    <div class="text-center">
+                        <h5>Expected Revenue</h5>
+                        <h2><t t-esc="state.expectedRevenue"/></h2>
+                    </div>
+                </DashboardItem>
+
+            </div>
+
+            <div class="row m-3 gap-3">
+                <DashboardItem size="2">
+                    <PieChart
+                        title="'Sale Pipeline &amp; Each Stage Size'"
+                        labels="state.groupedRevenue.labels"
+                        values="state.groupedRevenue.values"
+                    />
+                </DashboardItem>
+                <DashboardItem size="3">
+                    <BarChart
+                        title="'Sale Pipeline &amp; Each Stage Size'"
+                        labels="state.groupedRevenue.labels"
+                        values="state.groupedRevenue.values"
+                    />
+                </DashboardItem>
+            </div>
+        </Layout>
+    </t>
+</template>

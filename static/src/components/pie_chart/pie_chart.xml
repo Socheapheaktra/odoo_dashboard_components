@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<templates xml:space="preserve">
+    <t t-name="odoo_dashboard_components.PieChart">
+        <div class="o_pie_chart">
+            <canvas t-ref="canvas" style="width: 100%; height: 260px;"/>
+        </div>
+    </t>
+</templates>

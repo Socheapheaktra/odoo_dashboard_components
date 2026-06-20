@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<templates xml:spac="preserve">
+    <t t-name="odoo_dashboard_components.DashboardItem">
+        <div class="o_dashboard_item card shadow-sm h-100" t-att-style="widthStyle">
+            <div class="card-body">
+                <t t-slot="default"/>
+            </div>
+        </div>
+    </t>
+</templates>

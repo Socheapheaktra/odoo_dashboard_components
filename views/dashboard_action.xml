@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="action_crm_lead_opportunity_and_revenue_dashboard" model="ir.actions.client">
+        <field name="name">Opportunity and Revenue</field>
+        <field name="tag">crm_lead_dashboard</field>
+    </record>
+</odoo>

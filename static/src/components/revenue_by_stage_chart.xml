@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+</odoo>
+<!--<template xml:space="preserve">-->
+<!--    <t t-name="odoo_dashboard_components.RevenueByStageChart">-->
+<!--        <div class="o_card p-3">-->
+<!--            <h4>Expected Revenue by Stage</h4>-->
+
+<!--            <t t-if="state.chartData">-->
+<!--                <GraphRenderer config="state.chartData"/>-->
+<!--            </t>-->
+
+<!--            <t t-else="">-->
+<!--                <span class="text-muted">Loading…</span>-->
+<!--            </t>-->
+<!--        </div>-->
+<!--</t>-->
+<!--</template>-->
